@@ -45,6 +45,8 @@ claude plugin uninstall agent-skills@giacomomasseron-skills
 
 Restart Claude Code after updating, or run `/reload-plugins`.
 
+Updates aren't automatic by default. To get new versions without running these commands, turn on auto-update: run `/plugin`, open the **Marketplaces** tab, select `giacomomasseron-skills` and turn auto-update on. Claude Code then checks for updates in each new session.
+
 ### Other agents (skills CLI)
 
 Skills are installed with the `skills` CLI from [skills.sh](https://skills.sh). It requires Node.js 22.20 or later.
@@ -89,6 +91,12 @@ npx skills add giacomomasseron/agent-skills --skill database-architect -a claude
 ```bash
 npx skills update
 npx skills remove database-architect
+```
+
+`npx skills update` only updates skills you already have. To also install skills added to this repo since your last install, run:
+
+```bash
+npx skills update --discover
 ```
 
 See the [skills.sh CLI docs](https://skills.sh/docs/cli) for the full command reference.
