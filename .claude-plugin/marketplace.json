@@ -1,0 +1,14 @@
+{
+  "name": "giacomomasseron-skills",
+  "description": "Skills for AI coding agents by giacomomasseroni.",
+  "owner": {
+    "name": "giacomomasseroni"
+  },
+  "plugins": [
+    {
+      "name": "agent-skills",
+      "source": "./",
+      "description": "A collection of skills for AI coding agents: database-architect designs relational database schemas."
+    }
+  ]
+}
